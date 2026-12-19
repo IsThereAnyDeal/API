@@ -25,6 +25,12 @@ info:
 
     ## Access
 
+    > ### Registration of new apps is currently paused
+    > Due to recent large volume of new API users and requests for approval, we have decided to pause registration of new apps. If you already have an app registered and you have your api keys, API will still work as you're used to.
+    > We expect we'll open registrations again in Q1/27, after we make some new necessary tools, and rethink API structure and TOS.
+    > If you are interested in academic usage of our API, reach out to us directly.
+    > Any news will be posted first in the #api channel of our [Discord](https://itad.link/discord).
+
     Most of the endpoints will be restricted by either API key or OAuth.
     In order to get neccessary keys, you have to [register your app](https://isthereanydeal.com/apps/my/).
     Upon registration, api keys and OAuth credentials will be generated for you.
